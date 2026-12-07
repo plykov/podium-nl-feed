@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:10:00+01:00",
+  "updatedAt": "2026-12-07T07:11:00+01:00",
   "added": [
     {
       "event_id": "evt-20261208-charis-veenendaal",
@@ -17,7 +17,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-07"
     },
     {
       "event_id": "evt-20261209-charis-borger",
@@ -35,7 +35,25 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-07"
+    },
+    {
+      "event_id": "evt-20261210-charis-elburg",
+      "title": "Charis Music - Kerstconcerten",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "city": "Elburg",
+      "province": "Gelderland",
+      "venue": "Zandverhalen",
+      "organiser": "Charis Music",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://revive.nl/event/charis-music-kerstconcert-3/",
+      "status": "confirmed",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
     },
     {
       "event_id": "evt-20261211-symphony-barendrecht",
@@ -50,10 +68,10 @@
       "language": "Dutch",
       "ticket_url": "https://eventsforchrist.nl/en/event/symphony-of-praise-kerst-2026",
       "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "",
-      "status": "lead",
+      "confirmation_url": "https://revive.nl/event/symphony-of-praise-kersteditie/",
+      "status": "confirmed",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-07"
     },
     {
       "event_id": "evt-20261210-blessed-conference",
@@ -71,7 +89,7 @@
       "confirmation_url": "https://revive.nl/event/blessed-conference-3/",
       "status": "confirmed",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-07"
     },
     {
       "event_id": "evt-20261219-worship-night-dien",
@@ -89,7 +107,7 @@
       "confirmation_url": "https://worship-night.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-07"
     },
     {
       "event_id": "evt-20261212-make-some-noise-kids",
@@ -104,10 +122,46 @@
       "language": "Dutch",
       "ticket_url": "https://eventsforchrist.nl/en/event/make-some-noise-kids-kerst-2026",
       "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "",
-      "status": "lead",
+      "confirmation_url": "https://revive.nl/event/make-some-noise-kids-kerst/",
+      "status": "confirmed",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-07"
+    },
+    {
+      "event_id": "evt-20261212-charis-gravenzande",
+      "title": "Charis Music - Kerstconcerten",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "city": "'s-Gravenzande",
+      "province": "Zuid-Holland",
+      "venue": "Zalencentrum de Kiem",
+      "organiser": "Charis Music",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://revive.nl/event/charis-music-kerstconcert-4/",
+      "status": "confirmed",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
+    },
+    {
+      "event_id": "evt-20261212-remko-harms-schiedam",
+      "title": "Remko Harms - kerst",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "city": "Schiedam",
+      "province": "Zuid-Holland",
+      "venue": "Dorpskerk",
+      "organiser": "Remko Harms",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/remko-harms-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/remko-harms-kerst-2026",
+      "status": "lead",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
     },
     {
       "event_id": "evt-20261213-neoklassiek-heerenveen",
@@ -125,7 +179,79 @@
       "confirmation_url": "https://hipsy.nl/neoklassieknederland",
       "status": "confirmed",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-07"
+    },
+    {
+      "event_id": "evt-20261211-brabant-sinfonia-cenakel",
+      "title": "Brabant Sinfonia - Onvoltooide dromen",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Het Cenakel",
+      "organiser": "Brabant Sinfonia",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.cenakel.nl/",
+      "discovery_url": "https://muziekladder.nl/",
+      "confirmation_url": "https://www.cenakel.nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
+    },
+    {
+      "event_id": "evt-20261213-smet-cenakel",
+      "title": "S.M.E.T. Kamermuziek Hoorntrio",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Het Cenakel",
+      "organiser": "S.M.E.T.",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.cenakel.nl/",
+      "discovery_url": "https://www.wearepublic.nl/venues/het-cenakel",
+      "confirmation_url": "https://www.cenakel.nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
+    },
+    {
+      "event_id": "evt-20261217-reni-elisa-voorthuizen",
+      "title": "Kerstconcerten Reni, Elisa & dochters",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "city": "Voorthuizen",
+      "province": "Gelderland",
+      "venue": "Beloofde Land",
+      "organiser": "Reni, Elisa & dochters",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
+      "status": "lead",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
+    },
+    {
+      "event_id": "evt-20261220-betoverende-pianisten-cenakel",
+      "title": "Betoverende Pianisten Lestari Scholtes & Gwylim Janssens",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Het Cenakel",
+      "organiser": "Betoverende Pianisten",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.cenakel.nl/",
+      "discovery_url": "https://www.wearepublic.nl/venues/het-cenakel",
+      "confirmation_url": "https://www.cenakel.nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07"
     },
     {
       "event_id": "evt-20270523-schindler-tilburg",
@@ -143,7 +269,7 @@
       "confirmation_url": "https://hipsy.nl/neoklassieknederland",
       "status": "confirmed",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-07"
     },
     {
       "event_id": "evt-20261219-tearfund-kerstconcert",
@@ -161,7 +287,7 @@
       "confirmation_url": "https://www.missienederland.nl/agenda",
       "status": "lead",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-07"
     },
     {
       "event_id": "evt-20261228-hgjb-kerstconferentie",
@@ -179,10 +305,10 @@
       "confirmation_url": "https://www.missienederland.nl/agenda",
       "status": "lead",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-07"
     }
   ],
-  "skipped": 5,
-  "failures": ["DoorBrekers iCal: calendar URL found but not fully scraped this run", "Eventbrite NL: limited direct hits confirmed", "christelijkeconcertagenda.nl: many listings but details incomplete without further fetch", "HipSy Cenakel/Tilburg: no new chapel recitals matching criteria this run"],
-  "notes": "Previous inbox was placeholder due to size limit; rebuilt with confirmed and lead events from primary sources for Dec 2026 onwards. Quiet on intimate halls today."
+  "skipped": 8,
+  "failures": ["DoorBrekers iCal: public ICS found but not fully parsed this run", "Eventbrite NL: limited new confirmed hits", "christelijkeconcertagenda.nl: listings present but many lack organiser confirmation pages"],
+  "notes": "Added new Charis dates, Remko Harms, Reni Elisa, and Cenakel chapel concerts (Brabant Sinfonia, S.M.E.T., Betoverende Pianisten). Existing items verified and retained."
 }
