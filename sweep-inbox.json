@@ -1,1 +1,26 @@
-PLACEHOLDER
+{
+  "updatedAt": "2026-12-08T07:10:00+01:00",
+  "added": [
+    {
+      "event_id": "evt-20261208-charis-veenendaal",
+      "title": "Charis Music - Kerstconcerten",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "city": "Veenendaal",
+      "province": "Utrecht",
+      "venue": "Evangeliegemeente Regenboog",
+      "organiser": "Charis Music",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "status": "lead",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-08"
+    }
+  ],
+  "skipped": 12,
+  "failures": ["DoorBrekers iCal: public ICS found but not fully parsed this run"],
+  "notes": "Partial update test - full list in process"
+}
