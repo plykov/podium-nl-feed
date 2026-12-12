@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-11T07:10:00+01:00",
+  "updatedAt": "2026-12-12T07:10:00+01:00",
   "added": [
-    {
-      "event_id": "evt-20261211-symphony-barendrecht",
-      "title": "Symphony of Praise - Kersteditie",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "city": "Barendrecht",
-      "province": "Zuid-Holland",
-      "venue": "Bethelkerk",
-      "organiser": "Symphony of Praise",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/symphony-of-praise-kerst-2026",
-      "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "https://eventsforchrist.nl/en/event/symphony-of-praise-kerst-2026",
-      "status": "lead",
-      "first_seen": "2026-12-09",
-      "last_verified": "2026-12-11"
-    },
     {
       "event_id": "evt-20261212-msnk-veenendaal",
       "title": "Make Some Noise Kids - Kerst",
@@ -35,7 +17,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/make-some-noise-kids-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-09",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261212-remko-schiedam",
@@ -53,25 +35,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/remko-harms-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-09",
-      "last_verified": "2026-12-11"
-    },
-    {
-      "event_id": "evt-20261220-celtic-dordrecht",
-      "title": "Celtic Worship - Christmas",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "city": "Dordrecht",
-      "province": "Zuid-Holland",
-      "venue": "Jozua",
-      "organiser": "Celtic Worship",
-      "event_type": "concert",
-      "language": "English",
-      "ticket_url": "https://eventsforchrist.nl/en/event/celtic-worship-christmas-2026",
-      "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "https://eventsforchrist.nl/en/event/celtic-worship-christmas-2026",
-      "status": "lead",
-      "first_seen": "2026-12-09",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261212-charis-gravenzande",
@@ -89,7 +53,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-10",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261212-symphony-vriezenveen",
@@ -107,7 +71,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/symphony-of-praise-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-10",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261213-charis-rijssen",
@@ -125,7 +89,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-10",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261213-symphony-zwolle",
@@ -143,7 +107,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/symphony-of-praise-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261214-charis-hardinxveld",
@@ -161,7 +125,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261215-charis-ochten",
@@ -179,7 +143,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261216-charis-denhelder",
@@ -197,7 +161,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261217-reni-voorthuizen",
@@ -215,7 +179,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
       "status": "lead",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261218-charis-zwolle",
@@ -233,7 +197,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261218-reni-schoonhoven",
@@ -251,7 +215,7 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
       "status": "lead",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261219-msnk-dordrecht",
@@ -269,7 +233,187 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/make-some-noise-kids-kerst-2026",
       "status": "lead",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261219-charis-wijkenaalburg",
+      "title": "Charis Music - Kerstconcerten",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Wijk en Aalburg",
+      "province": "Noord-Brabant",
+      "venue": "De Burg",
+      "organiser": "Charis Music",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "status": "lead",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261219-strandheem-celtic",
+      "title": "Strandheem Festival - Kerst met Celtic Worship",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Surhuisterveen",
+      "province": "Friesland",
+      "venue": "De Flambou",
+      "organiser": "Strandheem Festival",
+      "event_type": "concert",
+      "language": "Bilingual",
+      "ticket_url": "https://eventsforchrist.nl/en/event/kerst-met-celtic-worship-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/kerst-met-celtic-worship-2026",
+      "status": "lead",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261219-totheil-barneveld",
+      "title": "Kerstviering Tot Heil des Volks",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Barneveld",
+      "province": "Gelderland",
+      "venue": "Christelijke Studio Het Kruispunt",
+      "organiser": "Tot Heil des Volks",
+      "event_type": "service",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/kerstviering-tot-heil-des-volks",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/kerstviering-tot-heil-des-volks",
+      "status": "lead",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261219-worship-dien",
+      "title": "Worship Night",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Hardinxveld-Giessendam",
+      "province": "Zuid-Holland",
+      "venue": "Zalencentrum De Parel",
+      "organiser": "Dien",
+      "event_type": "worship_night",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/worship-night-with-dien-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://worship-night.nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261219-tearfund-online",
+      "title": "Tearfund online Kerstconcert: Stille nacht",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Online",
+      "province": "Nationwide",
+      "venue": "Online",
+      "organiser": "Tearfund",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.tearfund.nl/kerstconcert",
+      "discovery_url": "https://www.missienederland.nl/agenda",
+      "confirmation_url": "https://www.tearfund.nl/kerstconcert",
+      "status": "confirmed",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261220-charis-alphen",
+      "title": "Charis Music - Kerstconcerten",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "city": "Alphen aan den Rijn",
+      "province": "Zuid-Holland",
+      "venue": "BapNoord - Goede Herderkerk",
+      "organiser": "Charis Music",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "status": "lead",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261220-celtic-dordrecht",
+      "title": "Celtic Worship - Christmas",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "city": "Dordrecht",
+      "province": "Zuid-Holland",
+      "venue": "Jozua",
+      "organiser": "Celtic Worship",
+      "event_type": "concert",
+      "language": "English",
+      "ticket_url": "https://eventsforchrist.nl/en/event/celtic-worship-christmas-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/celtic-worship-christmas-2026",
+      "status": "lead",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261221-msnk-zwolle",
+      "title": "Make Some Noise Kids - Kerst",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "city": "Zwolle",
+      "province": "Overijssel",
+      "venue": "Verrijzeniskerk",
+      "organiser": "Make Some Noise Kids",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/make-some-noise-kids-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/make-some-noise-kids-kerst-2026",
+      "status": "lead",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261221-charis-harderwijk",
+      "title": "Charis Music - Kerstconcerten",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "city": "Harderwijk",
+      "province": "Gelderland",
+      "venue": "De Regenboog",
+      "organiser": "Charis Music",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "status": "lead",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261221-reni-genemuiden",
+      "title": "Kerstconcerten Reni, Elisa & Dochters",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "city": "Genemuiden",
+      "province": "Overijssel",
+      "venue": "Gereformeerde kerk Genemuiden",
+      "organiser": "Reni, Elisa & Dochters",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
+      "status": "lead",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
     },
     {
       "event_id": "evt-20261221-celtic-veenendaal",
@@ -287,10 +431,82 @@
       "confirmation_url": "https://eventsforchrist.nl/en/event/celtic-worship-christmas-2026",
       "status": "lead",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261222-charis-surhuisterveen",
+      "title": "Charis Music - Kerstconcerten",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "city": "Surhuisterveen",
+      "province": "Friesland",
+      "venue": "De Flambou",
+      "organiser": "Charis Music",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "status": "lead",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261222-reni-putten",
+      "title": "Kerstconcerten Reni, Elisa & Dochters",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "city": "Putten",
+      "province": "Gelderland",
+      "venue": "Gereformeerde kerk Putten",
+      "organiser": "Reni, Elisa & Dochters",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
+      "status": "lead",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261223-charis-dronten",
+      "title": "Charis Music - Kerstconcerten",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "city": "Dronten",
+      "province": "Flevoland",
+      "venue": "De Meerpaal",
+      "organiser": "Charis Music",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "status": "lead",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "event_id": "evt-20261228-hgjb-kerstconferentie",
+      "title": "HGJB-Kerstconferentie",
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-30",
+      "city": "Ambt Delden",
+      "province": "Overijssel",
+      "venue": "De Kroeze Danne",
+      "organiser": "HGJB",
+      "event_type": "conference",
+      "language": "Dutch",
+      "ticket_url": "https://hgjb.nl/event/kerstconferentie/",
+      "discovery_url": "https://www.missienederland.nl/agenda",
+      "confirmation_url": "https://hgjb.nl/event/kerstconferentie/",
+      "status": "confirmed",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12"
     }
   ],
-  "skipped": 18,
-  "failures": ["DoorBrekers iCal: public ICS scanned, mostly historical/recurring with few near-term public events", "Cenakel.nl: page loads but minimal concert list content", "HipSy: majority results non-qualifying (yoga/dance/workshops/soundhealing)", "rkactiviteiten.nl: homepage loads but agenda requires deeper navigation not fully scraped this run"],
-  "notes": "Added new Symphony Zwolle, multiple Charis dates, Reni/Elisa family concerts, MSNK Dordrecht and Celtic Veenendaal; kept prior current items and updated verification; dropped past Dec 10 events."
+  "skipped": 22,
+  "failures": ["HipSy: anti-bot block, no event list retrieved", "Cenakel.nl: homepage loads with minimal concert details", "DoorBrekers iCal: not re-scanned this run", "rkactiviteiten.nl: loaded but mostly liturgie/bezinning, few qualifying public concerts added"],
+  "notes": "Added new Charis dates (Wijk en Aalburg to Dronten), MSNK Zwolle, Reni Genemuiden/Putten, Strandheem Celtic, Tot Heil viering, Dien Worship Night, Tearfund online concert and HGJB Kerstconferentie; dropped past Dec 11 Symphony; updated all last_verified."
 }
