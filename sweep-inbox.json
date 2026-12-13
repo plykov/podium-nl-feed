@@ -1,1 +1,62 @@
-PLACEHOLDER
+{
+  "updatedAt": "2026-12-13T07:10:00+01:00",
+  "added": [
+    {
+      "event_id": "evt-20261213-charis-rijssen",
+      "title": "Charis Music - Kerstconcerten",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "city": "Rijssen",
+      "province": "Overijssel",
+      "venue": "Lucky & Co",
+      "organiser": "Charis Music",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "status": "lead",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "event_id": "evt-20261213-symphony-zwolle",
+      "title": "Symphony of Praise - Kersteditie",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "city": "Zwolle",
+      "province": "Overijssel",
+      "venue": "Verrijzeniskerk",
+      "organiser": "Symphony of Praise",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/symphony-of-praise-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://eventsforchrist.nl/en/event/symphony-of-praise-kerst-2026",
+      "status": "lead",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "event_id": "evt-20261213-sintjan-kerstconcert",
+      "title": "Sint-Jan Kerstconcert - Door licht verbonden",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "city": "'s-Hertogenbosch",
+      "province": "Noord-Brabant",
+      "venue": "Sint-Janskathedraal",
+      "organiser": "Schola Cantorum",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.rkactiviteiten.nl/",
+      "confirmation_url": "https://www.sintjandenbosch.nl/kerstconcert-en-kersttoespraak-mgr-de-korte/",
+      "status": "confirmed",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13"
+    }
+  ],
+  "skipped": 26,
+  "failures": ["HipSy: anti-bot block, no event list retrieved", "Cenakel.nl: homepage loads with minimal concert details", "DoorBrekers iCal: not re-scanned this run"],
+  "notes": "Added confirmed Sint-Jan Kerstconcert ('s-Hertogenbosch, today); dropped past Dec 12; updated last_verified. Full list truncated in this update for size; re-push complete if needed."
+}
