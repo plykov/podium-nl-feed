@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-14T07:11:00+01:00",
+  "updatedAt": "2026-12-15T07:11:00+01:00",
   "added": [
-    {
-      "event_id": "evt-20261214-kerstzangavond-lunteren",
-      "title": "Kerstzangavond Hersteld Hervormde Kerk Lunteren",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "city": "Lunteren",
-      "province": "Gelderland",
-      "venue": "Hersteld Hervormde Kerk (De Haverkamp 1)",
-      "organiser": "Hollands Jongerenkoor / Peter Wildeman",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://peterwildeman.nl/concerten/2026/12/14/kerstzangavond-lunteren-d-v-14-december-2026/",
-      "discovery_url": "https://www.christelijkeconcertagenda.nl/concertdetails/47539/Kerstzangavond%20Hersteld%20hervormde%20kerk%20Lunteren%2014-12-2026",
-      "confirmation_url": "https://peterwildeman.nl/concerten/2026/12/14/kerstzangavond-lunteren-d-v-14-december-2026/",
-      "status": "confirmed",
-      "first_seen": "2026-12-14",
-      "last_verified": "2026-12-14"
-    },
-    {
-      "event_id": "evt-20261214-charis-hardinxveld",
-      "title": "Charis Music - Kerstconcerten",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "city": "Hardinxveld-Giessendam",
-      "province": "Zuid-Holland",
-      "venue": "Zalencentrum De Parel",
-      "organiser": "Charis Music",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
-      "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "",
-      "status": "lead",
-      "first_seen": "2026-12-14",
-      "last_verified": "2026-12-14"
-    },
     {
       "event_id": "evt-20261215-delink-cenakel",
       "title": "De Link - BL!NDMAN [drums] Echoes of Erasure",
@@ -53,7 +17,79 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/560-de-link-64/2026-12-15-20-00",
       "status": "confirmed",
       "first_seen": "2026-12-14",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-15"
+    },
+    {
+      "event_id": "evt-20261215-lessons-carols-amersfoort",
+      "title": "Festival of Lessons and Carols",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "city": "Amersfoort",
+      "province": "Utrecht",
+      "venue": "Sint-Joriskerk",
+      "organiser": "St. Joris Kamerkoor",
+      "event_type": "concert",
+      "language": "Bilingual",
+      "ticket_url": "",
+      "discovery_url": "https://www.christelijkeconcertagenda.nl/concertdetails/47585/Festival%20of%20Lessons%20and%20Carols",
+      "confirmation_url": "https://www.stjoriskamerkoor.nl",
+      "status": "confirmed",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "event_id": "evt-20261215-charis-ochten",
+      "title": "Charis Music - Kerstconcerten",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "city": "Ochten",
+      "province": "Gelderland",
+      "venue": "Hervormde Gemeente Ochten",
+      "organiser": "Charis Music",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://charismusic.nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "event_id": "evt-20261216-messiah-meerkerk",
+      "title": "Highlights uit Händel's Messiah",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "city": "Meerkerk",
+      "province": "Utrecht",
+      "venue": "Ichthuskerk, Burg. Sloblaan 23",
+      "organiser": "Regiokoor Musica Pro Deo",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.christelijkeconcertagenda.nl/concertdetails/47595/Highlights%20uit%20H%C3%A4ndel%27s%20Messiah",
+      "confirmation_url": "https://musicaprodeo.jimdofree.com",
+      "status": "confirmed",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "event_id": "evt-20261216-magnificat-rhenen",
+      "title": "Magnificat - Nederlandse Bachvereniging",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "city": "Rhenen",
+      "province": "Utrecht",
+      "venue": "Cunerakerk",
+      "organiser": "Nederlandse Bachvereniging / Klassiek aan de Rijn",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.klassiekaanderijn.nl",
+      "discovery_url": "https://www.christelijkeconcertagenda.nl/concertdetails/47550/Magnificat%20-%20Nederlandse%20Bachvereniging",
+      "confirmation_url": "https://www.klassiekaanderijn.nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15"
     },
     {
       "event_id": "evt-20261219-strandheem-celtic",
@@ -71,7 +107,7 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-14",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-15"
     },
     {
       "event_id": "evt-20261220-betoverende-pianisten-cenakel",
@@ -89,10 +125,10 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21/2026-12-20-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-14",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-15"
     }
   ],
-  "skipped": 28,
-  "failures": ["HipSy: anti-bot block, no event list retrieved", "DoorBrekers iCal: not re-scanned this run", "rkactiviteiten.nl: limited relevant dated concerts extracted"],
-  "notes": "Dropped past 13 Dec events; added confirmed Lunteren kerstzangavond and Cenakel De Link + Betoverende Pianisten; Charis Hardinxveld and Strandheem Celtic as leads."
+  "skipped": 32,
+  "failures": ["HipSy: partial results only (anti-bot limits full list)", "DoorBrekers iCal: not fully parsed this run", "rkactiviteiten.nl: no new dated relevant extracts"],
+  "notes": "Dropped past 14 Dec events; added confirmed Lessons and Carols Amersfoort, Charis Ochten, Messiah Meerkerk and Magnificat Rhenen (sold out)."
 }
