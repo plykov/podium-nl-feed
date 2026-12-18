@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-17T07:10:00+01:00",
+  "updatedAt": "2026-12-18T07:10:00+01:00",
   "added": [
-    {
-      "event_id": "evt-20261217-jesus-college-haarlem",
-      "title": "The College Choir of Jesus College, Cambridge",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "city": "Haarlem",
-      "province": "Noord-Holland",
-      "venue": "Kathedraal St. Bavo",
-      "organiser": "Jesus College Choir / Koorschool Haarlem",
-      "event_type": "concert",
-      "language": "English",
-      "ticket_url": "https://www.bavoconcert.nl",
-      "discovery_url": "https://www.rkactiviteiten.nl/",
-      "confirmation_url": "https://www.jesus.cam.ac.uk/articles/christmas-choir-tour-netherlands",
-      "status": "confirmed",
-      "first_seen": "2026-12-16",
-      "last_verified": "2026-12-17"
-    },
-    {
-      "event_id": "evt-20261217-reni-elisa-voorthuizen",
-      "title": "Kerstconcerten Reni, Elisa & dochters",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "city": "Voorthuizen",
-      "province": "Gelderland",
-      "venue": "Het beloofde land",
-      "organiser": "Reni & Elisa",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
-      "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "",
-      "status": "lead",
-      "first_seen": "2026-12-16",
-      "last_verified": "2026-12-17"
-    },
     {
       "event_id": "evt-20261218-charis-zwolle",
       "title": "Charis Music - Kerstconcert",
@@ -53,7 +17,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-16",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261218-reni-elisa-schoonhoven",
@@ -71,7 +35,25 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
+    },
+    {
+      "event_id": "evt-20261218-genezingsdienst-echten",
+      "title": "Genezingsdienst Drenthe - Schud de Plaatsen",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "city": "Echten",
+      "province": "Drenthe",
+      "venue": "'d Olde Karke Echten",
+      "organiser": "Schud de Plaatsen",
+      "event_type": "service",
+      "language": "Dutch",
+      "ticket_url": "https://www.eventbrite.nl/e/genezingsdienst-echten-schud-de-plaatsen-tickets-2003244773042",
+      "discovery_url": "https://revive.nl/evenementen/",
+      "confirmation_url": "https://schuddeplaatsen.nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261219-strandheem-celtic",
@@ -89,7 +71,7 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-14",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261219-charis-wijkaalburg",
@@ -107,7 +89,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-16",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261219-make-some-noise-dordrecht",
@@ -122,10 +104,10 @@
       "language": "Dutch",
       "ticket_url": "https://eventsforchrist.nl/en/event/make-some-noise-kids-kerst-2026",
       "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "",
-      "status": "lead",
+      "confirmation_url": "https://makesomenoisekids.com/nl/",
+      "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261219-worship-night-hardinxveld",
@@ -143,7 +125,7 @@
       "confirmation_url": "https://worship-night.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261220-betoverende-pianisten-cenakel",
@@ -161,7 +143,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21/2026-12-20-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-14",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261220-charis-alphen",
@@ -179,7 +161,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-16",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261220-celtic-worship-dordrecht",
@@ -194,10 +176,10 @@
       "language": "English",
       "ticket_url": "https://eventsforchrist.nl/en/event/celtic-worship-christmas-2026",
       "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "",
-      "status": "lead",
+      "confirmation_url": "https://celticworship.co.uk/",
+      "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261221-charis-harderwijk",
@@ -215,7 +197,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261221-reni-elisa-genemuiden",
@@ -233,7 +215,43 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
+    },
+    {
+      "event_id": "evt-20261221-make-some-noise-zwolle",
+      "title": "Make Some Noise Kids - Kerstconcert",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "city": "Zwolle",
+      "province": "Overijssel",
+      "venue": "Verrijzeniskerk",
+      "organiser": "Make Some Noise Kids",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/make-some-noise-kids-kerst-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://makesomenoisekids.com/nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "event_id": "evt-20261221-celtic-worship-veenendaal",
+      "title": "Celtic Worship - Christmas",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "city": "Veenendaal",
+      "province": "Utrecht",
+      "venue": "Evangeliegemeente De Regenboog",
+      "organiser": "Celtic Worship",
+      "event_type": "concert",
+      "language": "English",
+      "ticket_url": "https://eventsforchrist.nl/en/event/celtic-worship-christmas-2026",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://celticworship.co.uk/",
+      "status": "confirmed",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261222-charis-surhuisterveen",
@@ -251,7 +269,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261222-reni-elisa-putten",
@@ -269,7 +287,7 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "event_id": "evt-20261223-charis-dronten",
@@ -287,10 +305,10 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     }
   ],
-  "skipped": 42,
+  "skipped": 38,
   "failures": ["HipSy: blocked by Cloudflare secure connection check", "DoorBrekers iCal: not fully parsed this run", "Eventbrite NL: limited new confirmed hits beyond aggregators"],
-  "notes": "Dropped past 16 Dec events; added confirmed Charis 21-23 Dec dates, Worship Night Hardinxveld, and leads for Make Some Noise Dordrecht and additional Reni Elisa dates."
+  "notes": "Dropped past 17 Dec events; added confirmed Genezingsdienst Echten 18 Dec, Make Some Noise Zwolle 21 Dec, Celtic Worship Veenendaal 21 Dec; updated last_verified on remaining."
 }
