@@ -1,60 +1,6 @@
 {
-  "updatedAt": "2026-12-18T07:10:00+01:00",
+  "updatedAt": "2026-12-19T07:15:00+01:00",
   "added": [
-    {
-      "event_id": "evt-20261218-charis-zwolle",
-      "title": "Charis Music - Kerstconcert",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "city": "Zwolle",
-      "province": "Overijssel",
-      "venue": "Verrijzeniskerk",
-      "organiser": "Charis Music",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
-      "discovery_url": "https://revive.nl/evenementen/",
-      "confirmation_url": "https://charismusic.nl/",
-      "status": "confirmed",
-      "first_seen": "2026-12-16",
-      "last_verified": "2026-12-18"
-    },
-    {
-      "event_id": "evt-20261218-reni-elisa-schoonhoven",
-      "title": "Kerstconcerten Reni, Elisa & dochters",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "city": "Schoonhoven",
-      "province": "Zuid-Holland",
-      "venue": "Grote Kerk Schoonhoven",
-      "organiser": "Reni & Elisa",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
-      "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "",
-      "status": "lead",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-18"
-    },
-    {
-      "event_id": "evt-20261218-genezingsdienst-echten",
-      "title": "Genezingsdienst Drenthe - Schud de Plaatsen",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "city": "Echten",
-      "province": "Drenthe",
-      "venue": "'d Olde Karke Echten",
-      "organiser": "Schud de Plaatsen",
-      "event_type": "service",
-      "language": "Dutch",
-      "ticket_url": "https://www.eventbrite.nl/e/genezingsdienst-echten-schud-de-plaatsen-tickets-2003244773042",
-      "discovery_url": "https://revive.nl/evenementen/",
-      "confirmation_url": "https://schuddeplaatsen.nl/",
-      "status": "confirmed",
-      "first_seen": "2026-12-18",
-      "last_verified": "2026-12-18"
-    },
     {
       "event_id": "evt-20261219-strandheem-celtic",
       "title": "Strandheem Festival - Kerst met Celtic Worship",
@@ -71,7 +17,7 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-14",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261219-charis-wijkaalburg",
@@ -89,7 +35,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-16",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261219-make-some-noise-dordrecht",
@@ -107,7 +53,7 @@
       "confirmation_url": "https://makesomenoisekids.com/nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261219-worship-night-hardinxveld",
@@ -125,7 +71,79 @@
       "confirmation_url": "https://worship-night.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
+    },
+    {
+      "event_id": "evt-20261219-totheil-barneveld",
+      "title": "Kerstviering Tot Heil des Volks",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Barneveld",
+      "province": "Gelderland",
+      "venue": "Christelijke Studio Het Kruispunt",
+      "organiser": "Tot Heil des Volks",
+      "event_type": "service",
+      "language": "Dutch",
+      "ticket_url": "https://eventsforchrist.nl/en/event/kerstviering-tot-heil-des-volks",
+      "discovery_url": "https://eventsforchrist.nl/",
+      "confirmation_url": "https://thdv.nl/kerstviering",
+      "status": "confirmed",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "event_id": "evt-20261219-kerst-outreach-rotterdam",
+      "title": "Kerst Outreach met evangelisten Clement en Lisa van Engel",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Rotterdam",
+      "province": "Zuid-Holland",
+      "venue": "Pinkstergemeente Kom en Zie",
+      "organiser": "Pinkstergemeente Kom en Zie Rotterdam",
+      "event_type": "service",
+      "language": "Dutch",
+      "ticket_url": "https://www.eventbrite.nl/e/kerst-outreach-met-evangelisten-clement-en-lisa-van-engel-tickets-2005536115509",
+      "discovery_url": "https://revive.nl/evenementen/",
+      "confirmation_url": "https://www.komenzie.nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "event_id": "evt-20261219-evangelisatiedag-enschede",
+      "title": "Landelijke Evangelisatiedag",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Enschede",
+      "province": "Overijssel",
+      "venue": "Evangelische Gemeente Enschede",
+      "organiser": "Hope for Every Home",
+      "event_type": "training",
+      "language": "Dutch",
+      "ticket_url": "https://hopeforeveryhome.nl/evangelisatiedag/",
+      "discovery_url": "https://revive.nl/evenementen/",
+      "confirmation_url": "https://hopeforeveryhome.nl/evangelisatiedag/",
+      "status": "confirmed",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "event_id": "evt-20261219-tearfund-online-kerst",
+      "title": "Tearfund online Kerstconcert: Stille nacht (Trinity & Jurjen ten Brinke)",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Online",
+      "province": "Nationwide",
+      "venue": "Online",
+      "organiser": "Tearfund",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.tearfund.nl/kerstconcert",
+      "discovery_url": "https://www.missienederland.nl/agenda",
+      "confirmation_url": "https://www.tearfund.nl/kerstconcert",
+      "status": "confirmed",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261220-betoverende-pianisten-cenakel",
@@ -143,7 +161,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21/2026-12-20-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-14",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261220-charis-alphen",
@@ -161,7 +179,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-16",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261220-celtic-worship-dordrecht",
@@ -179,7 +197,7 @@
       "confirmation_url": "https://celticworship.co.uk/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261221-charis-harderwijk",
@@ -197,7 +215,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261221-reni-elisa-genemuiden",
@@ -215,7 +233,7 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261221-make-some-noise-zwolle",
@@ -233,7 +251,7 @@
       "confirmation_url": "https://makesomenoisekids.com/nl/",
       "status": "confirmed",
       "first_seen": "2026-12-18",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261221-celtic-worship-veenendaal",
@@ -251,7 +269,7 @@
       "confirmation_url": "https://celticworship.co.uk/",
       "status": "confirmed",
       "first_seen": "2026-12-18",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261222-charis-surhuisterveen",
@@ -269,7 +287,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261222-reni-elisa-putten",
@@ -287,7 +305,7 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     },
     {
       "event_id": "evt-20261223-charis-dronten",
@@ -305,10 +323,10 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-19"
     }
   ],
-  "skipped": 38,
+  "skipped": 42,
   "failures": ["HipSy: blocked by Cloudflare secure connection check", "DoorBrekers iCal: not fully parsed this run", "Eventbrite NL: limited new confirmed hits beyond aggregators"],
-  "notes": "Dropped past 17 Dec events; added confirmed Genezingsdienst Echten 18 Dec, Make Some Noise Zwolle 21 Dec, Celtic Worship Veenendaal 21 Dec; updated last_verified on remaining."
+  "notes": "Dropped past 18 Dec events; added confirmed Kerstviering Tot Heil des Volks Barneveld, Kerst Outreach Rotterdam, Evangelisatiedag Enschede, Tearfund online Kerstconcert; updated last_verified on remaining."
 }
