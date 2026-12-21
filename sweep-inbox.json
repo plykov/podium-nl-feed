@@ -1,96 +1,6 @@
 {
-  "updatedAt": "2026-12-20T07:11:00+01:00",
+  "updatedAt": "2026-12-21T07:11:00+01:00",
   "added": [
-    {
-      "event_id": "evt-20261220-betoverende-pianisten-cenakel",
-      "title": "Betoverende Pianisten - Pianoduo Scholtes & Janssens",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "city": "Tilburg",
-      "province": "Noord-Brabant",
-      "venue": "Concertzaal Het Cenakel",
-      "organiser": "Betoverende Pianisten",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "",
-      "discovery_url": "https://www.cenakel.nl/agenda",
-      "confirmation_url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21/2026-12-20-16-00",
-      "status": "confirmed",
-      "first_seen": "2026-12-14",
-      "last_verified": "2026-12-20"
-    },
-    {
-      "event_id": "evt-20261220-charis-alphen",
-      "title": "Charis Music - Kerstconcert",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "city": "Alphen aan den Rijn",
-      "province": "Zuid-Holland",
-      "venue": "BapNoord - Goede Herderkerk",
-      "organiser": "Charis Music",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
-      "discovery_url": "https://revive.nl/evenementen/",
-      "confirmation_url": "https://charismusic.nl/",
-      "status": "confirmed",
-      "first_seen": "2026-12-16",
-      "last_verified": "2026-12-20"
-    },
-    {
-      "event_id": "evt-20261220-celtic-worship-dordrecht",
-      "title": "Celtic Worship - Christmas",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "city": "Dordrecht",
-      "province": "Zuid-Holland",
-      "venue": "Jozua",
-      "organiser": "Celtic Worship",
-      "event_type": "concert",
-      "language": "English",
-      "ticket_url": "https://eventsforchrist.nl/en/event/celtic-worship-christmas-2026",
-      "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "https://celticworship.co.uk/",
-      "status": "confirmed",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-20"
-    },
-    {
-      "event_id": "evt-20261220-joy-for-people-dokkum",
-      "title": "Kerstconcert Keep the Faith - Joy for People Gospel Choir",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "city": "Dokkum",
-      "province": "Friesland",
-      "venue": "De Herberg",
-      "organiser": "Joy for People Gospel Choir",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://www.joyforpeople.nl/agenda",
-      "discovery_url": "https://christelijkeconcertagenda.nl/",
-      "confirmation_url": "https://www.joyforpeople.nl/agenda",
-      "status": "confirmed",
-      "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20"
-    },
-    {
-      "event_id": "evt-20261220-cle-de-soul-denbosch",
-      "title": "Kerstconcert met La Cl\u00e9 de Soul",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "city": "'s-Hertogenbosch",
-      "province": "Noord-Brabant",
-      "venue": "Museum Het Zwanenbroedershuis",
-      "organiser": "La Cl\u00e9 de Soul",
-      "event_type": "concert",
-      "language": "Bilingual",
-      "ticket_url": "https://hipsy.nl/event/226084-kerstconcert-met-la-cle-de-soul",
-      "discovery_url": "https://hipsy.nl/",
-      "confirmation_url": "https://hipsy.nl/event/226084-kerstconcert-met-la-cle-de-soul",
-      "status": "confirmed",
-      "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20"
-    },
     {
       "event_id": "evt-20261221-charis-harderwijk",
       "title": "Charis Music - Kerstconcert",
@@ -107,7 +17,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-21"
     },
     {
       "event_id": "evt-20261221-reni-elisa-genemuiden",
@@ -125,7 +35,7 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-21"
     },
     {
       "event_id": "evt-20261221-make-some-noise-zwolle",
@@ -143,7 +53,7 @@
       "confirmation_url": "https://makesomenoisekids.com/nl/",
       "status": "confirmed",
       "first_seen": "2026-12-18",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-21"
     },
     {
       "event_id": "evt-20261221-celtic-worship-veenendaal",
@@ -161,7 +71,25 @@
       "confirmation_url": "https://celticworship.co.uk/",
       "status": "confirmed",
       "first_seen": "2026-12-18",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-21"
+    },
+    {
+      "event_id": "evt-20261221-johannes-de-heer-nijkerk",
+      "title": "Kerstconcert Groot Nederlands Johannes de Heer koor",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "city": "Nijkerk",
+      "province": "Gelderland",
+      "venue": "Fonteinkerk",
+      "organiser": "Groot Nederlands Johannes de Heer koor / Wilbert Magr\u00e9",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.johannesdeheerkoor.nl/concert/68/kerstconcert-nijkerk-2026/",
+      "discovery_url": "https://wilbertmagre.nl/",
+      "confirmation_url": "https://wilbertmagre.nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21"
     },
     {
       "event_id": "evt-20261222-charis-surhuisterveen",
@@ -179,7 +107,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-21"
     },
     {
       "event_id": "evt-20261222-reni-elisa-putten",
@@ -197,7 +125,7 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-21"
     },
     {
       "event_id": "evt-20261223-charis-dronten",
@@ -215,10 +143,28 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-21"
+    },
+    {
+      "event_id": "evt-20261223-veluws-mannenensemble-elburg",
+      "title": "Uniek kerstconcert Veluws Mannenensemble met kunstfluiter Geert Chatrou",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "city": "Elburg",
+      "province": "Gelderland",
+      "venue": "Grote Kerk",
+      "organiser": "Veluws Mannenensemble / Wilbert Magr\u00e9",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://wilbertmagre.nl/concert/205/uniek-kerstconcert/",
+      "discovery_url": "https://christelijkeconcertagenda.nl/",
+      "confirmation_url": "https://www.wilbertmagre.nl",
+      "status": "confirmed",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21"
     }
   ],
-  "skipped": 38,
+  "skipped": 42,
   "failures": ["HipSy search listings: Cloudflare challenge on query pages", "DoorBrekers iCal: 404 not found", "Eventbrite NL: no new confirmed hits beyond aggregators"],
-  "notes": "Dropped past 19 Dec events; added confirmed Kerstconcert Keep the Faith Joy for People Dokkum and Kerstconcert La Cl\u00e9 de Soul Den Bosch; updated last_verified on remaining current."
+  "notes": "Dropped past 20 Dec events; added confirmed Kerstconcert Groot Nederlands Johannes de Heer koor Nijkerk and Uniek kerstconcert Veluws Mannenensemble Elburg; updated last_verified on remaining current."
 }
