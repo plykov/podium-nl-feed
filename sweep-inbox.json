@@ -1,96 +1,6 @@
 {
-  "updatedAt": "2026-12-21T07:11:00+01:00",
+  "updatedAt": "2026-12-22T07:11:00+01:00",
   "added": [
-    {
-      "event_id": "evt-20261221-charis-harderwijk",
-      "title": "Charis Music - Kerstconcert",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "city": "Harderwijk",
-      "province": "Gelderland",
-      "venue": "De Regenboog",
-      "organiser": "Charis Music",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
-      "discovery_url": "https://charismusic.nl/",
-      "confirmation_url": "https://charismusic.nl/",
-      "status": "confirmed",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-21"
-    },
-    {
-      "event_id": "evt-20261221-reni-elisa-genemuiden",
-      "title": "Kerstconcerten Reni, Elisa & dochters",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "city": "Genemuiden",
-      "province": "Overijssel",
-      "venue": "Gereformeerde kerk Genemuiden",
-      "organiser": "Reni & Elisa",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
-      "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "",
-      "status": "lead",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-21"
-    },
-    {
-      "event_id": "evt-20261221-make-some-noise-zwolle",
-      "title": "Make Some Noise Kids - Kerstconcert",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "city": "Zwolle",
-      "province": "Overijssel",
-      "venue": "Verrijzeniskerk",
-      "organiser": "Make Some Noise Kids",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/make-some-noise-kids-kerst-2026",
-      "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "https://makesomenoisekids.com/nl/",
-      "status": "confirmed",
-      "first_seen": "2026-12-18",
-      "last_verified": "2026-12-21"
-    },
-    {
-      "event_id": "evt-20261221-celtic-worship-veenendaal",
-      "title": "Celtic Worship - Christmas",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "city": "Veenendaal",
-      "province": "Utrecht",
-      "venue": "Evangeliegemeente De Regenboog",
-      "organiser": "Celtic Worship",
-      "event_type": "concert",
-      "language": "English",
-      "ticket_url": "https://eventsforchrist.nl/en/event/celtic-worship-christmas-2026",
-      "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "https://celticworship.co.uk/",
-      "status": "confirmed",
-      "first_seen": "2026-12-18",
-      "last_verified": "2026-12-21"
-    },
-    {
-      "event_id": "evt-20261221-johannes-de-heer-nijkerk",
-      "title": "Kerstconcert Groot Nederlands Johannes de Heer koor",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "city": "Nijkerk",
-      "province": "Gelderland",
-      "venue": "Fonteinkerk",
-      "organiser": "Groot Nederlands Johannes de Heer koor / Wilbert Magr\u00e9",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://www.johannesdeheerkoor.nl/concert/68/kerstconcert-nijkerk-2026/",
-      "discovery_url": "https://wilbertmagre.nl/",
-      "confirmation_url": "https://wilbertmagre.nl/",
-      "status": "confirmed",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-21"
-    },
     {
       "event_id": "evt-20261222-charis-surhuisterveen",
       "title": "Charis Music - Kerstconcert",
@@ -107,7 +17,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-22"
     },
     {
       "event_id": "evt-20261222-reni-elisa-putten",
@@ -125,7 +35,7 @@
       "confirmation_url": "",
       "status": "lead",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-22"
     },
     {
       "event_id": "evt-20261223-charis-dronten",
@@ -143,7 +53,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-22"
     },
     {
       "event_id": "evt-20261223-veluws-mannenensemble-elburg",
@@ -161,10 +71,64 @@
       "confirmation_url": "https://www.wilbertmagre.nl",
       "status": "confirmed",
       "first_seen": "2026-12-21",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-22"
+    },
+    {
+      "event_id": "evt-20261224-hillsong-christmas-eve-amsterdam",
+      "title": "Hillsong Christmas Eve Spectacular",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "city": "Amsterdam",
+      "province": "Noord-Holland",
+      "venue": "Amsterdam RAI",
+      "organiser": "Hillsong Church Netherlands",
+      "event_type": "service",
+      "language": "English",
+      "ticket_url": "https://www.eventbrite.co.uk/e/hillsong-nl-christmas-eve-spectacular-tickets-2003560974810",
+      "discovery_url": "https://revive.nl/event/hillsong-christmas-eve-spectacular-in-amsterdam-rai/",
+      "confirmation_url": "https://hillsong.com/netherlands/christmas/",
+      "status": "confirmed",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "event_id": "evt-20261226-kerstconcert-kaarslicht-capelle",
+      "title": "Kerstconcert bij kaarslicht",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "city": "Capelle aan den IJssel",
+      "province": "Zuid-Holland",
+      "venue": "Dorpskerk",
+      "organiser": "Cees van der Slik / Dorpskerk Capelle",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.christelijkeconcertagenda.nl/concertdetails/47687/Kerstconcert%20bij%20kaarslicht",
+      "confirmation_url": "https://dorpskerkcapelle.nl",
+      "status": "confirmed",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "event_id": "evt-20270110-delta-piano-trio-tilburg",
+      "title": "Nieuwjaarsconcert: Delta Piano Trio (S.M.E.T. Kamermuziek)",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Concertzaal Het Cenakel",
+      "organiser": "Stichting Het Cenakel",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.cenakel.nl/agenda/547-s-m-e-t-kamermuziek-22/2027-01-10-12-30",
+      "discovery_url": "https://www.cenakel.nl/agenda",
+      "confirmation_url": "https://www.cenakel.nl/agenda/547-s-m-e-t-kamermuziek-22/2027-01-10-12-30",
+      "status": "confirmed",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22"
     }
   ],
-  "skipped": 42,
-  "failures": ["HipSy search listings: Cloudflare challenge on query pages", "DoorBrekers iCal: 404 not found", "Eventbrite NL: no new confirmed hits beyond aggregators"],
-  "notes": "Dropped past 20 Dec events; added confirmed Kerstconcert Groot Nederlands Johannes de Heer koor Nijkerk and Uniek kerstconcert Veluws Mannenensemble Elburg; updated last_verified on remaining current."
+  "skipped": 38,
+  "failures": ["HipSy search listings: Cloudflare challenge on query pages", "DoorBrekers iCal: 404 not found", "Eventbrite NL: no new confirmed hits beyond aggregators", "brabantorgel.nl: fetch failed"],
+  "notes": "Dropped past 21 Dec events; added confirmed Hillsong Christmas Eve Amsterdam, Kerstconcert bij kaarslicht Capelle and Cenakel Delta Piano Trio Tilburg; updated last_verified on remaining current."
 }
