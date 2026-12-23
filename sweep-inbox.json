@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-22T07:11:00+01:00",
+  "updatedAt": "2026-12-23T07:15:00+01:00",
   "added": [
-    {
-      "event_id": "evt-20261222-charis-surhuisterveen",
-      "title": "Charis Music - Kerstconcert",
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "city": "Surhuisterveen",
-      "province": "Friesland",
-      "venue": "De Flambou",
-      "organiser": "Charis Music",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
-      "discovery_url": "https://charismusic.nl/",
-      "confirmation_url": "https://charismusic.nl/",
-      "status": "confirmed",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-22"
-    },
-    {
-      "event_id": "evt-20261222-reni-elisa-putten",
-      "title": "Kerstconcerten Reni, Elisa & dochters",
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "city": "Putten",
-      "province": "Gelderland",
-      "venue": "Gereformeerde kerk Putten",
-      "organiser": "Reni & Elisa",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/reni-elisa-dichtbij",
-      "discovery_url": "https://eventsforchrist.nl/",
-      "confirmation_url": "",
-      "status": "lead",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-22"
-    },
     {
       "event_id": "evt-20261223-charis-dronten",
       "title": "Charis Music - Kerstconcert",
@@ -53,7 +17,7 @@
       "confirmation_url": "https://charismusic.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-22"
+      "last_verified": "2026-12-23"
     },
     {
       "event_id": "evt-20261223-veluws-mannenensemble-elburg",
@@ -71,7 +35,43 @@
       "confirmation_url": "https://www.wilbertmagre.nl",
       "status": "confirmed",
       "first_seen": "2026-12-21",
-      "last_verified": "2026-12-22"
+      "last_verified": "2026-12-23"
+    },
+    {
+      "event_id": "evt-20261223-harm-hoeve-leeuwarden",
+      "title": "Harm Hoeve kerstconcert met kerstfantasie\u00ebn",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "city": "Leeuwarden",
+      "province": "Friesland",
+      "venue": "Grote of Jacobijnerkerk",
+      "organiser": "Harm Hoeve / ConsoloNL",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://consolonl.nl/concert/kerstconcert-op-het-muller-orgel-leeuwarden/",
+      "discovery_url": "https://christelijkeconcertagenda.nl/",
+      "confirmation_url": "https://consolonl.nl/concert/kerstconcert-op-het-muller-orgel-leeuwarden/",
+      "status": "confirmed",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "event_id": "evt-20261223-festival-nine-lessons-woerden",
+      "title": "Festival of Nine Lessons and Carols",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "city": "Woerden",
+      "province": "Utrecht",
+      "venue": "Bethlehemkerk",
+      "organiser": "Koor Preludium",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://christelijkeconcertagenda.nl/",
+      "confirmation_url": "",
+      "status": "lead",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
     },
     {
       "event_id": "evt-20261224-hillsong-christmas-eve-amsterdam",
@@ -89,7 +89,25 @@
       "confirmation_url": "https://hillsong.com/netherlands/christmas/",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-22"
+      "last_verified": "2026-12-23"
+    },
+    {
+      "event_id": "evt-20261224-gospel-street-jam-denhaag",
+      "title": "Gospel Street Jam \u2013 Celebrate Jesus!",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "city": "Den Haag",
+      "province": "Zuid-Holland",
+      "venue": "Spuiplein",
+      "organiser": "ReBlessed Music Ministries",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://revive.nl/event/donderdag-24-december-2026-tussen-1300-1500-gospel-street-jam-in-den-haag/",
+      "confirmation_url": "https://reblessed.nl/",
+      "status": "confirmed",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
     },
     {
       "event_id": "evt-20261226-kerstconcert-kaarslicht-capelle",
@@ -107,7 +125,7 @@
       "confirmation_url": "https://dorpskerkcapelle.nl",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-22"
+      "last_verified": "2026-12-23"
     },
     {
       "event_id": "evt-20270110-delta-piano-trio-tilburg",
@@ -125,10 +143,10 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/547-s-m-e-t-kamermuziek-22/2027-01-10-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-22"
+      "last_verified": "2026-12-23"
     }
   ],
-  "skipped": 38,
-  "failures": ["HipSy search listings: Cloudflare challenge on query pages", "DoorBrekers iCal: 404 not found", "Eventbrite NL: no new confirmed hits beyond aggregators", "brabantorgel.nl: fetch failed"],
-  "notes": "Dropped past 21 Dec events; added confirmed Hillsong Christmas Eve Amsterdam, Kerstconcert bij kaarslicht Capelle and Cenakel Delta Piano Trio Tilburg; updated last_verified on remaining current."
+  "skipped": 42,
+  "failures": ["HipSy query pages: Cloudflare challenge", "DoorBrekers iCal: 404", "brabantorgel.nl: fetch failed", "truetickets.nl: no new hits"],
+  "notes": "Dropped past 22 Dec events; added confirmed Harm Hoeve organ concert Leeuwarden and Gospel Street Jam Den Haag, plus lead Festival of Nine Lessons and Carols Woerden; refreshed last_verified."
 }
