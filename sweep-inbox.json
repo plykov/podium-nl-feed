@@ -1,78 +1,6 @@
 {
-  "updatedAt": "2026-12-23T07:15:00+01:00",
+  "updatedAt": "2026-12-24T07:15:00+01:00",
   "added": [
-    {
-      "event_id": "evt-20261223-charis-dronten",
-      "title": "Charis Music - Kerstconcert",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "city": "Dronten",
-      "province": "Flevoland",
-      "venue": "De Meerpaal",
-      "organiser": "Charis Music",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://eventsforchrist.nl/en/event/charis-music-kerst-2026",
-      "discovery_url": "https://charismusic.nl/",
-      "confirmation_url": "https://charismusic.nl/",
-      "status": "confirmed",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-23"
-    },
-    {
-      "event_id": "evt-20261223-veluws-mannenensemble-elburg",
-      "title": "Uniek kerstconcert Veluws Mannenensemble met kunstfluiter Geert Chatrou",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "city": "Elburg",
-      "province": "Gelderland",
-      "venue": "Grote Kerk",
-      "organiser": "Veluws Mannenensemble / Wilbert Magr\u00e9",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://wilbertmagre.nl/concert/205/uniek-kerstconcert/",
-      "discovery_url": "https://christelijkeconcertagenda.nl/",
-      "confirmation_url": "https://www.wilbertmagre.nl",
-      "status": "confirmed",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-23"
-    },
-    {
-      "event_id": "evt-20261223-harm-hoeve-leeuwarden",
-      "title": "Harm Hoeve kerstconcert met kerstfantasie\u00ebn",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "city": "Leeuwarden",
-      "province": "Friesland",
-      "venue": "Grote of Jacobijnerkerk",
-      "organiser": "Harm Hoeve / ConsoloNL",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "https://consolonl.nl/concert/kerstconcert-op-het-muller-orgel-leeuwarden/",
-      "discovery_url": "https://christelijkeconcertagenda.nl/",
-      "confirmation_url": "https://consolonl.nl/concert/kerstconcert-op-het-muller-orgel-leeuwarden/",
-      "status": "confirmed",
-      "first_seen": "2026-12-23",
-      "last_verified": "2026-12-23"
-    },
-    {
-      "event_id": "evt-20261223-festival-nine-lessons-woerden",
-      "title": "Festival of Nine Lessons and Carols",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "city": "Woerden",
-      "province": "Utrecht",
-      "venue": "Bethlehemkerk",
-      "organiser": "Koor Preludium",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "",
-      "discovery_url": "https://christelijkeconcertagenda.nl/",
-      "confirmation_url": "",
-      "status": "lead",
-      "first_seen": "2026-12-23",
-      "last_verified": "2026-12-23"
-    },
     {
       "event_id": "evt-20261224-hillsong-christmas-eve-amsterdam",
       "title": "Hillsong Christmas Eve Spectacular",
@@ -89,7 +17,7 @@
       "confirmation_url": "https://hillsong.com/netherlands/christmas/",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-24"
     },
     {
       "event_id": "evt-20261224-gospel-street-jam-denhaag",
@@ -107,7 +35,25 @@
       "confirmation_url": "https://reblessed.nl/",
       "status": "confirmed",
       "first_seen": "2026-12-23",
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-24"
+    },
+    {
+      "event_id": "evt-20261224-rainbow-gospel-amsterdam",
+      "title": "Christmas Gospel Concert FT. Rainbow Gospel Singers",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "city": "Amsterdam",
+      "province": "Noord-Holland",
+      "venue": "Power City",
+      "organiser": "Rainbow Gospel Singers / Power City",
+      "event_type": "concert",
+      "language": "English",
+      "ticket_url": "https://www.eventbrite.com/e/christmas-gospel-concert-ft-rainbow-gospel-singers-tickets-2001264351548",
+      "discovery_url": "https://www.christelijkeconcertagenda.nl/concertdetails/47235/Christmas%20Gospel%20Concert%20FT.%20Rainbow%20Gospel%20Singers",
+      "confirmation_url": "",
+      "status": "lead",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24"
     },
     {
       "event_id": "evt-20261226-kerstconcert-kaarslicht-capelle",
@@ -125,7 +71,25 @@
       "confirmation_url": "https://dorpskerkcapelle.nl",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-24"
+    },
+    {
+      "event_id": "evt-20270109-nieuwjaarsconcert-boxtel",
+      "title": "Nieuwjaarsconcert Tommy van Doorn orgel",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "city": "Boxtel",
+      "province": "Noord-Brabant",
+      "venue": "Sint-Petrusbasiliek",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24"
     },
     {
       "event_id": "evt-20270110-delta-piano-trio-tilburg",
@@ -143,10 +107,46 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/547-s-m-e-t-kamermuziek-22/2027-01-10-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-24"
+    },
+    {
+      "event_id": "evt-20270112-de-link-cenakel-tilburg",
+      "title": "De Link: Rembrandt Frerichs (stille film live muziek)",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Concertzaal Het Cenakel",
+      "organiser": "Stichting Het Cenakel / De Link",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.delink.nl",
+      "discovery_url": "https://www.cenakel.nl/agenda",
+      "confirmation_url": "https://www.cenakel.nl/agenda/561-de-link-65/2027-01-12-20-00",
+      "status": "confirmed",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "event_id": "evt-20270117-betoverende-pianisten-tilburg",
+      "title": "Betoverende Pianisten: Marie Fran\u00e7ois",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Concertzaal Het Cenakel",
+      "organiser": "Stichting Het Cenakel",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.cenakel.nl/agenda/553-betoverende-pianisten-22/2027-01-17-16-00",
+      "discovery_url": "https://www.cenakel.nl/agenda",
+      "confirmation_url": "https://www.cenakel.nl/agenda/553-betoverende-pianisten-22/2027-01-17-16-00",
+      "status": "confirmed",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24"
     }
   ],
-  "skipped": 42,
-  "failures": ["HipSy query pages: Cloudflare challenge", "DoorBrekers iCal: 404", "brabantorgel.nl: fetch failed", "truetickets.nl: no new hits"],
-  "notes": "Dropped past 22 Dec events; added confirmed Harm Hoeve organ concert Leeuwarden and Gospel Street Jam Den Haag, plus lead Festival of Nine Lessons and Carols Woerden; refreshed last_verified."
+  "skipped": 38,
+  "failures": ["HipSy query pages: Cloudflare challenge", "DoorBrekers iCal: previous 404, calendar URL noted", "truetickets.nl: no new immediate hits", "rkactiviteiten.nl: no new public concerts"],
+  "notes": "Dropped past 23 Dec events; added lead Rainbow Gospel Amsterdam 24 Dec, confirmed Cenakel De Link 12 Jan and Betoverende Pianisten 17 Jan, plus Brabantorgel Boxtel 9 Jan; refreshed last_verified."
 }
