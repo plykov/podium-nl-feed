@@ -1,59 +1,23 @@
 {
-  "updatedAt": "2026-12-24T07:15:00+01:00",
+  "updatedAt": "2026-12-25T07:10:00+01:00",
   "added": [
     {
-      "event_id": "evt-20261224-hillsong-christmas-eve-amsterdam",
-      "title": "Hillsong Christmas Eve Spectacular",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "city": "Amsterdam",
-      "province": "Noord-Holland",
-      "venue": "Amsterdam RAI",
-      "organiser": "Hillsong Church Netherlands",
+      "event_id": "evt-20261225-kerstzangdienst-voorthuizen",
+      "title": "Kerstzangdienst Dorpskerk Voorthuizen",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "city": "Voorthuizen",
+      "province": "Gelderland",
+      "venue": "Hervormde Dorpskerk",
+      "organiser": "Hervormde Zangvereniging Vox Vivenda",
       "event_type": "service",
-      "language": "English",
-      "ticket_url": "https://www.eventbrite.co.uk/e/hillsong-nl-christmas-eve-spectacular-tickets-2003560974810",
-      "discovery_url": "https://revive.nl/event/hillsong-christmas-eve-spectacular-in-amsterdam-rai/",
-      "confirmation_url": "https://hillsong.com/netherlands/christmas/",
-      "status": "confirmed",
-      "first_seen": "2026-12-22",
-      "last_verified": "2026-12-24"
-    },
-    {
-      "event_id": "evt-20261224-gospel-street-jam-denhaag",
-      "title": "Gospel Street Jam \u2013 Celebrate Jesus!",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "city": "Den Haag",
-      "province": "Zuid-Holland",
-      "venue": "Spuiplein",
-      "organiser": "ReBlessed Music Ministries",
-      "event_type": "concert",
       "language": "Dutch",
       "ticket_url": "",
-      "discovery_url": "https://revive.nl/event/donderdag-24-december-2026-tussen-1300-1500-gospel-street-jam-in-den-haag/",
-      "confirmation_url": "https://reblessed.nl/",
+      "discovery_url": "https://www.christelijkeconcertagenda.nl/concertdetails/47685/Kerstzangdienst%20Dorpskerk%20Voorthuizen",
+      "confirmation_url": "https://www.voxvivenda.nl/agenda/",
       "status": "confirmed",
-      "first_seen": "2026-12-23",
-      "last_verified": "2026-12-24"
-    },
-    {
-      "event_id": "evt-20261224-rainbow-gospel-amsterdam",
-      "title": "Christmas Gospel Concert FT. Rainbow Gospel Singers",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "city": "Amsterdam",
-      "province": "Noord-Holland",
-      "venue": "Power City",
-      "organiser": "Rainbow Gospel Singers / Power City",
-      "event_type": "concert",
-      "language": "English",
-      "ticket_url": "https://www.eventbrite.com/e/christmas-gospel-concert-ft-rainbow-gospel-singers-tickets-2001264351548",
-      "discovery_url": "https://www.christelijkeconcertagenda.nl/concertdetails/47235/Christmas%20Gospel%20Concert%20FT.%20Rainbow%20Gospel%20Singers",
-      "confirmation_url": "",
-      "status": "lead",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-24"
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25"
     },
     {
       "event_id": "evt-20261226-kerstconcert-kaarslicht-capelle",
@@ -71,7 +35,25 @@
       "confirmation_url": "https://dorpskerkcapelle.nl",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-24"
+      "last_verified": "2026-12-25"
+    },
+    {
+      "event_id": "evt-20261227-orgelconcert-denbosch",
+      "title": "Kerst-orgelconcert Willem H\u00f6rmann",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "city": "'s-Hertogenbosch",
+      "province": "Noord-Brabant",
+      "venue": "Sint-Cathrienkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25"
     },
     {
       "event_id": "evt-20270109-nieuwjaarsconcert-boxtel",
@@ -89,7 +71,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-24"
+      "last_verified": "2026-12-25"
     },
     {
       "event_id": "evt-20270110-delta-piano-trio-tilburg",
@@ -107,7 +89,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/547-s-m-e-t-kamermuziek-22/2027-01-10-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-24"
+      "last_verified": "2026-12-25"
     },
     {
       "event_id": "evt-20270112-de-link-cenakel-tilburg",
@@ -125,7 +107,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/561-de-link-65/2027-01-12-20-00",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-24"
+      "last_verified": "2026-12-25"
     },
     {
       "event_id": "evt-20270117-betoverende-pianisten-tilburg",
@@ -143,10 +125,64 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/553-betoverende-pianisten-22/2027-01-17-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-24"
+      "last_verified": "2026-12-25"
+    },
+    {
+      "event_id": "evt-20270130-mythos-lochem",
+      "title": "Mythos",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "city": "Lochem",
+      "province": "Gelderland",
+      "venue": "Gudulakerk",
+      "organiser": "Vocaal Ensemble Cordier",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://hipsy.nl/event/257352-mythos",
+      "discovery_url": "https://hipsy.nl/event/257352-mythos",
+      "confirmation_url": "https://hipsy.nl/event/257352-mythos",
+      "status": "confirmed",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25"
+    },
+    {
+      "event_id": "evt-20270209-de-link-cenakel-tilburg",
+      "title": "De Link: Kayva van Gangelen / Perforator",
+      "start_date": "2027-02-09",
+      "end_date": "2027-02-09",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Concertzaal Het Cenakel",
+      "organiser": "Stichting Het Cenakel / De Link",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.delink.nl",
+      "discovery_url": "https://www.cenakel.nl/agenda",
+      "confirmation_url": "https://www.cenakel.nl/agenda/562-de-link-66/2027-02-09-20-00",
+      "status": "confirmed",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25"
+    },
+    {
+      "event_id": "evt-20270514-einaudi-denbosch",
+      "title": "Onder Einaudi's Vleugels",
+      "start_date": "2027-05-14",
+      "end_date": "2027-05-14",
+      "city": "'s-Hertogenbosch",
+      "province": "Noord-Brabant",
+      "venue": "Grote Kerk",
+      "organiser": "Neoklassieke Concerten Nederland",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://hipsy.nl/event/245524-onder-einaudis-vleugels-den-bosch",
+      "discovery_url": "https://hipsy.nl/event/245524-onder-einaudis-vleugels-den-bosch",
+      "confirmation_url": "https://hipsy.nl/event/245524-onder-einaudis-vleugels-den-bosch",
+      "status": "confirmed",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25"
     }
   ],
-  "skipped": 38,
+  "skipped": 42,
   "failures": ["HipSy query pages: Cloudflare challenge", "DoorBrekers iCal: previous 404, calendar URL noted", "truetickets.nl: no new immediate hits", "rkactiviteiten.nl: no new public concerts"],
-  "notes": "Dropped past 23 Dec events; added lead Rainbow Gospel Amsterdam 24 Dec, confirmed Cenakel De Link 12 Jan and Betoverende Pianisten 17 Jan, plus Brabantorgel Boxtel 9 Jan; refreshed last_verified."
+  "notes": "Dropped past 24 Dec events; added confirmed Kerstzangdienst Voorthuizen 25 Dec, Den Bosch orgel 27 Dec, Cenakel De Link 9 Feb, HipSy Mythos Lochem 30 Jan and Einaudi Den Bosch 14 May; refreshed last_verified."
 }
