@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-25T07:10:00+01:00",
+  "updatedAt": "2026-12-26T07:10:00+01:00",
   "added": [
-    {
-      "event_id": "evt-20261225-kerstzangdienst-voorthuizen",
-      "title": "Kerstzangdienst Dorpskerk Voorthuizen",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "city": "Voorthuizen",
-      "province": "Gelderland",
-      "venue": "Hervormde Dorpskerk",
-      "organiser": "Hervormde Zangvereniging Vox Vivenda",
-      "event_type": "service",
-      "language": "Dutch",
-      "ticket_url": "",
-      "discovery_url": "https://www.christelijkeconcertagenda.nl/concertdetails/47685/Kerstzangdienst%20Dorpskerk%20Voorthuizen",
-      "confirmation_url": "https://www.voxvivenda.nl/agenda/",
-      "status": "confirmed",
-      "first_seen": "2026-12-25",
-      "last_verified": "2026-12-25"
-    },
     {
       "event_id": "evt-20261226-kerstconcert-kaarslicht-capelle",
       "title": "Kerstconcert bij kaarslicht",
@@ -35,7 +17,7 @@
       "confirmation_url": "https://dorpskerkcapelle.nl",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "event_id": "evt-20261227-orgelconcert-denbosch",
@@ -53,7 +35,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "event_id": "evt-20270109-nieuwjaarsconcert-boxtel",
@@ -71,7 +53,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "event_id": "evt-20270110-delta-piano-trio-tilburg",
@@ -89,7 +71,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/547-s-m-e-t-kamermuziek-22/2027-01-10-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "event_id": "evt-20270112-de-link-cenakel-tilburg",
@@ -107,7 +89,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/561-de-link-65/2027-01-12-20-00",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "event_id": "evt-20270117-betoverende-pianisten-tilburg",
@@ -125,7 +107,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/553-betoverende-pianisten-22/2027-01-17-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "event_id": "evt-20270130-mythos-lochem",
@@ -143,7 +125,7 @@
       "confirmation_url": "https://hipsy.nl/event/257352-mythos",
       "status": "confirmed",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "event_id": "evt-20270209-de-link-cenakel-tilburg",
@@ -161,7 +143,79 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/562-de-link-66/2027-02-09-20-00",
       "status": "confirmed",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
+    },
+    {
+      "event_id": "evt-20270214-smet-valentijn-tilburg",
+      "title": "Valentijnsconcert S.M.E.T.: Doris Hochscheid & Frans van Ruth (Troost & Liefde)",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Concertzaal Het Cenakel",
+      "organiser": "Stichting Het Cenakel",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.cenakel.nl/agenda/548-s-m-e-t-kamermuziek-23/2027-02-14-12-30",
+      "discovery_url": "https://www.cenakel.nl/agenda",
+      "confirmation_url": "https://www.cenakel.nl/agenda/548-s-m-e-t-kamermuziek-23/2027-02-14-12-30",
+      "status": "confirmed",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26"
+    },
+    {
+      "event_id": "evt-20270221-betoverende-pianisten-gugnin-tilburg",
+      "title": "Betoverende Pianisten: Andrey Gugnin",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Concertzaal Het Cenakel",
+      "organiser": "Stichting Het Cenakel",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.cenakel.nl/agenda/554-betoverende-pianisten-23/2027-02-21-16-00",
+      "discovery_url": "https://www.cenakel.nl/agenda",
+      "confirmation_url": "https://www.cenakel.nl/agenda/554-betoverende-pianisten-23/2027-02-21-16-00",
+      "status": "confirmed",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26"
+    },
+    {
+      "event_id": "evt-20270314-smet-rietveld-tilburg",
+      "title": "S.M.E.T. Kamermuziek: Rietveld Ensemble (British Romantica)",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Concertzaal Het Cenakel",
+      "organiser": "Stichting Het Cenakel",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.cenakel.nl/agenda/549-s-m-e-t-kamermuziek-24/2027-03-14-12-30",
+      "discovery_url": "https://www.cenakel.nl/agenda",
+      "confirmation_url": "https://www.cenakel.nl/agenda/549-s-m-e-t-kamermuziek-24/2027-03-14-12-30",
+      "status": "confirmed",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26"
+    },
+    {
+      "event_id": "evt-20270321-betoverende-jongtalent-tilburg",
+      "title": "Betoverende Pianisten jong talent: Keshav Krishnan",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-21",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Concertzaal Het Cenakel",
+      "organiser": "Stichting Het Cenakel",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://www.cenakel.nl/agenda/555-betoverende-pianisten-jong-talent/2027-03-21-16-00",
+      "discovery_url": "https://www.cenakel.nl/agenda",
+      "confirmation_url": "https://www.cenakel.nl/agenda/555-betoverende-pianisten-jong-talent/2027-03-21-16-00",
+      "status": "confirmed",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26"
     },
     {
       "event_id": "evt-20270514-einaudi-denbosch",
@@ -179,10 +233,10 @@
       "confirmation_url": "https://hipsy.nl/event/245524-onder-einaudis-vleugels-den-bosch",
       "status": "confirmed",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     }
   ],
-  "skipped": 42,
-  "failures": ["HipSy query pages: Cloudflare challenge", "DoorBrekers iCal: previous 404, calendar URL noted", "truetickets.nl: no new immediate hits", "rkactiviteiten.nl: no new public concerts"],
-  "notes": "Dropped past 24 Dec events; added confirmed Kerstzangdienst Voorthuizen 25 Dec, Den Bosch orgel 27 Dec, Cenakel De Link 9 Feb, HipSy Mythos Lochem 30 Jan and Einaudi Den Bosch 14 May; refreshed last_verified."
+  "skipped": 55,
+  "failures": ["HipSy query pages: Cloudflare challenge", "DoorBrekers iCal: 404 on known URL", "truetickets.nl: no new immediate hits", "rkactiviteiten.nl: no new public concerts extracted"],
+  "notes": "Dropped past 25 Dec event; added four new confirmed Cenakel recitals (14 Feb Valentijn, 21 Feb Gugnin, 14 Mar Rietveld, 21 Mar Krishnan); refreshed last_verified on current items."
 }
