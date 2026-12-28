@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-27T07:10:00+01:00",
+  "updatedAt": "2026-12-28T07:12:00+01:00",
   "added": [
-    {
-      "event_id": "evt-20261227-orgelconcert-denbosch",
-      "title": "Kerst-orgelconcert Willem H\u00f6rmann",
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "city": "'s-Hertogenbosch",
-      "province": "Noord-Brabant",
-      "venue": "Sint-Cathrienkerk",
-      "organiser": "Brabantse Orgelfederatie",
-      "event_type": "concert",
-      "language": "Dutch",
-      "ticket_url": "",
-      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
-      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
-      "status": "confirmed",
-      "first_seen": "2026-12-25",
-      "last_verified": "2026-12-27"
-    },
     {
       "event_id": "evt-20270109-nieuwjaarsconcert-boxtel",
       "title": "Nieuwjaarsconcert Tommy van Doorn orgel",
@@ -35,7 +17,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270109-orgelconcert-waalwijk",
@@ -53,7 +35,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-27",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270110-delta-piano-trio-tilburg",
@@ -71,7 +53,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/547-s-m-e-t-kamermuziek-22/2027-01-10-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270112-de-link-cenakel-tilburg",
@@ -89,11 +71,11 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/561-de-link-65/2027-01-12-20-00",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270117-betoverende-pianisten-tilburg",
-      "title": "Betoverende Pianisten: Marie Fran\u00e7ois",
+      "title": "Betoverende Pianisten: Marie François",
       "start_date": "2027-01-17",
       "end_date": "2027-01-17",
       "city": "Tilburg",
@@ -107,11 +89,11 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/553-betoverende-pianisten-22/2027-01-17-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270123-lezing-orgel-oosterhout",
-      "title": "Lezing en klankillustratie Cavaill\u00e9-Coll-Mutin-orgel Jan Willems",
+      "title": "Lezing en klankillustratie Cavaillé-Coll-Mutin-orgel Jan Willems",
       "start_date": "2027-01-23",
       "end_date": "2027-01-23",
       "city": "Oosterhout",
@@ -125,7 +107,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/oosterhout-abdijkerk-van-de-onze-lieve-vrouweabdij/",
       "status": "confirmed",
       "first_seen": "2026-12-27",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270130-mythos-lochem",
@@ -143,7 +125,7 @@
       "confirmation_url": "https://hipsy.nl/event/257352-mythos",
       "status": "confirmed",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270209-de-link-cenakel-tilburg",
@@ -161,7 +143,25 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/562-de-link-66/2027-02-09-20-00",
       "status": "confirmed",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
+    },
+    {
+      "event_id": "evt-20270213-orgelconcert-waalwijk-stege",
+      "title": "Orgelconcert Hans Stege en Timo Beek (vierhandig)",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-13",
+      "city": "Waalwijk",
+      "province": "Noord-Brabant",
+      "venue": "Sint Jan de Doperkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270214-smet-valentijn-tilburg",
@@ -179,7 +179,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/548-s-m-e-t-kamermuziek-23/2027-02-14-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-26",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270221-betoverende-pianisten-gugnin-tilburg",
@@ -197,7 +197,25 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/554-betoverende-pianisten-23/2027-02-21-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-26",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
+    },
+    {
+      "event_id": "evt-20270313-orgelconcert-waalwijk-deelen",
+      "title": "Orgelconcert Robert van Deelen",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "city": "Waalwijk",
+      "province": "Noord-Brabant",
+      "venue": "Sint Jan de Doperkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270314-smet-rietveld-tilburg",
@@ -215,7 +233,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/549-s-m-e-t-kamermuziek-24/2027-03-14-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-26",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270321-betoverende-jongtalent-tilburg",
@@ -233,7 +251,25 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/555-betoverende-pianisten-jong-talent/2027-03-21-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-26",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
+    },
+    {
+      "event_id": "evt-20270410-orgelconcert-waalwijk-resseler",
+      "title": "Orgelconcert Frank Resseler m.m.v. Debby de Lima",
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-10",
+      "city": "Waalwijk",
+      "province": "Noord-Brabant",
+      "venue": "Sint Jan de Doperkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270411-smet-jongtalent-tilburg",
@@ -251,7 +287,25 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/550-s-m-e-t-kamermuziek-jong-talent/2027-04-11-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-27",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
+    },
+    {
+      "event_id": "evt-20270508-orgelconcert-waalwijk-veen",
+      "title": "Orgelconcert Arjan Veen",
+      "start_date": "2027-05-08",
+      "end_date": "2027-05-08",
+      "city": "Waalwijk",
+      "province": "Noord-Brabant",
+      "venue": "Sint Jan de Doperkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
     },
     {
       "event_id": "evt-20270514-einaudi-denbosch",
@@ -269,10 +323,123 @@
       "confirmation_url": "https://hipsy.nl/event/245524-onder-einaudis-vleugels-den-bosch",
       "status": "confirmed",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-27"
+      "last_verified": "2026-12-28"
+    },
+    {
+      "event_id": "evt-20270612-orgelconcert-waalwijk-brokelman",
+      "title": "Orgelconcert Walter Brokelman",
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-12",
+      "city": "Waalwijk",
+      "province": "Noord-Brabant",
+      "venue": "Sint Jan de Doperkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
+    },
+    {
+      "event_id": "evt-20270710-orgelconcert-waalwijk-budding",
+      "title": "Orgelconcert Luc Budding",
+      "start_date": "2027-07-10",
+      "end_date": "2027-07-10",
+      "city": "Waalwijk",
+      "province": "Noord-Brabant",
+      "venue": "Sint Jan de Doperkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
+    },
+    {
+      "event_id": "evt-20270911-orgelconcert-waalwijk-schoormans",
+      "title": "Orgelconcert Leander Schoormans",
+      "start_date": "2027-09-11",
+      "end_date": "2027-09-11",
+      "city": "Waalwijk",
+      "province": "Noord-Brabant",
+      "venue": "Sint Jan de Doperkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
+    },
+    {
+      "event_id": "evt-20271009-orgelconcert-waalwijk-haeften",
+      "title": "Orgelconcert Hans van Haeften",
+      "start_date": "2027-10-09",
+      "end_date": "2027-10-09",
+      "city": "Waalwijk",
+      "province": "Noord-Brabant",
+      "venue": "Sint Jan de Doperkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
+    },
+    {
+      "event_id": "evt-20271113-orgelconcert-waalwijk-twillert",
+      "title": "Orgelconcert Willem van Twillert",
+      "start_date": "2027-11-13",
+      "end_date": "2027-11-13",
+      "city": "Waalwijk",
+      "province": "Noord-Brabant",
+      "venue": "Sint Jan de Doperkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
+    },
+    {
+      "event_id": "evt-20271211-orgelconcert-waalwijk-koziel",
+      "title": "Orgelconcert Mariusz Koziel",
+      "start_date": "2027-12-11",
+      "end_date": "2027-12-11",
+      "city": "Waalwijk",
+      "province": "Noord-Brabant",
+      "venue": "Sint Jan de Doperkerk",
+      "organiser": "Brabantse Orgelfederatie",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "",
+      "discovery_url": "https://www.brabantorgel.nl/concertagenda/",
+      "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
+      "status": "confirmed",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28"
     }
   ],
-  "skipped": 48,
-  "failures": ["HipSy query pages: Cloudflare challenge", "DoorBrekers iCal: 404 on known URL", "truetickets.nl: no new immediate confirmed hits", "rkactiviteiten.nl: no new public concerts extracted", "eventsforchrist.nl: aggregator only, no confirmation_url"],
-  "notes": "Dropped past 26 Dec event; added new Cenakel jongtalent (11 Apr), Waalwijk Gerco Bor (9 Jan) and Oosterhout lezing (23 Jan); refreshed last_verified."
+  "skipped": 52,
+  "failures": ["HipSy query pages: Cloudflare challenge / secure connection",
+ "DoorBrekers iCal: 404 on known URL",
+ "truetickets.nl: aggregator listings, no new confirmed organiser pages fetched",
+ "rkactiviteiten.nl: no new public concerts extracted",
+ "eventsforchrist.nl: aggregator only, no confirmation_url",
+ "revive.nl/evenementen/: listings present but confirmation not fetched for new ones"],
+  "notes": "Dropped past 27 Dec event; added full 2027 Waalwijk orgel series from Brabantse Orgelfederatie; refreshed last_verified."
 }
