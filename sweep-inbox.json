@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:11:00+01:00",
+  "updatedAt": "2026-12-30T07:10:00+01:00",
   "added": [
     {
       "event_id": "evt-20270109-nieuwjaarsconcert-boxtel",
@@ -17,7 +17,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270109-orgelconcert-waalwijk",
@@ -35,7 +35,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-27",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270110-delta-piano-trio-tilburg",
@@ -53,7 +53,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/547-s-m-e-t-kamermuziek-22/2027-01-10-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-22",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270112-de-link-cenakel-tilburg",
@@ -71,7 +71,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/561-de-link-65/2027-01-12-20-00",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270117-betoverende-pianisten-tilburg",
@@ -89,7 +89,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/553-betoverende-pianisten-22/2027-01-17-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-24",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270123-lezing-orgel-oosterhout",
@@ -107,7 +107,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/oosterhout-abdijkerk-van-de-onze-lieve-vrouweabdij/",
       "status": "confirmed",
       "first_seen": "2026-12-27",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270130-mythos-lochem",
@@ -125,7 +125,7 @@
       "confirmation_url": "https://hipsy.nl/event/257352-mythos",
       "status": "confirmed",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270209-de-link-cenakel-tilburg",
@@ -143,7 +143,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/562-de-link-66/2027-02-09-20-00",
       "status": "confirmed",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270213-orgelconcert-waalwijk-stege",
@@ -161,7 +161,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270214-smet-valentijn-tilburg",
@@ -179,7 +179,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/548-s-m-e-t-kamermuziek-23/2027-02-14-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-26",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270221-betoverende-pianisten-gugnin-tilburg",
@@ -197,7 +197,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/554-betoverende-pianisten-23/2027-02-21-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-26",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270313-orgelconcert-waalwijk-deelen",
@@ -215,7 +215,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270314-smet-rietveld-tilburg",
@@ -233,7 +233,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/549-s-m-e-t-kamermuziek-24/2027-03-14-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-26",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270321-betoverende-jongtalent-tilburg",
@@ -251,7 +251,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/555-betoverende-pianisten-jong-talent/2027-03-21-16-00",
       "status": "confirmed",
       "first_seen": "2026-12-26",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270410-orgelconcert-waalwijk-resseler",
@@ -269,7 +269,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270411-smet-jongtalent-tilburg",
@@ -287,7 +287,7 @@
       "confirmation_url": "https://www.cenakel.nl/agenda/550-s-m-e-t-kamermuziek-jong-talent/2027-04-11-12-30",
       "status": "confirmed",
       "first_seen": "2026-12-27",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270508-orgelconcert-waalwijk-veen",
@@ -305,7 +305,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270514-einaudi-denbosch",
@@ -323,7 +323,25 @@
       "confirmation_url": "https://hipsy.nl/event/245524-onder-einaudis-vleugels-den-bosch",
       "status": "confirmed",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
+    },
+    {
+      "event_id": "evt-20270523-schindlers-list-cenakel-tilburg",
+      "title": "Schindler's List & andere vioolklassiekers",
+      "start_date": "2027-05-23",
+      "end_date": "2027-05-23",
+      "city": "Tilburg",
+      "province": "Noord-Brabant",
+      "venue": "Concertzaal Het Cenakel",
+      "organiser": "Neoklassieke Concerten Nederland",
+      "event_type": "concert",
+      "language": "Dutch",
+      "ticket_url": "https://hipsy.nl/event/245473-schindlers-list-andere-vioolklassiekers-tilburg",
+      "discovery_url": "https://hipsy.nl/event/245473-schindlers-list-andere-vioolklassiekers-tilburg",
+      "confirmation_url": "https://hipsy.nl/event/245473-schindlers-list-andere-vioolklassiekers-tilburg",
+      "status": "confirmed",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270612-orgelconcert-waalwijk-brokelman",
@@ -341,7 +359,25 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
+    },
+    {
+      "event_id": "evt-20270709-zera-worship-festival-voorthuizen",
+      "title": "ZERA Worship Festival 2027",
+      "start_date": "2027-07-09",
+      "end_date": "2027-07-11",
+      "city": "Voorthuizen",
+      "province": "Gelderland",
+      "venue": "Voorthuizen",
+      "organiser": "Stichting ZERA worship",
+      "event_type": "festival",
+      "language": "Dutch",
+      "ticket_url": "https://www.zeraworshipfestival.com",
+      "discovery_url": "https://www.zeraworshipfestival.com",
+      "confirmation_url": "https://www.zeraworshipfestival.com",
+      "status": "confirmed",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270710-orgelconcert-waalwijk-budding",
@@ -359,7 +395,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20270911-orgelconcert-waalwijk-schoormans",
@@ -377,7 +413,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20271009-orgelconcert-waalwijk-haeften",
@@ -395,7 +431,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20271113-orgelconcert-waalwijk-twillert",
@@ -413,7 +449,7 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     },
     {
       "event_id": "evt-20271211-orgelconcert-waalwijk-koziel",
@@ -431,10 +467,10 @@
       "confirmation_url": "https://www.brabantorgel.nl/concertagenda/",
       "status": "confirmed",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-30"
     }
   ],
-  "skipped": 68,
+  "skipped": 72,
   "failures": ["HipSy query pages: Cloudflare challenge / secure connection",
  "DoorBrekers iCal: 404 on known URL",
  "truetickets.nl: aggregator listings, no new confirmed organiser pages fetched",
@@ -442,5 +478,5 @@
  "eventsforchrist.nl: aggregator only, no confirmation_url",
  "revive.nl/evenementen/: listings present but confirmation not fetched for new ones",
  "christelijkeconcertagenda.nl: many listings but organiser confirmation not fully fetched this run"],
-  "notes": "Quiet day: refreshed last_verified on existing Cenakel and Brabant orgel series; no new confirmed events added."
+  "notes": "Added ZERA Worship Festival 2027 (Voorthuizen, confirmed on zeraworshipfestival.com) and Schindler's List recital at Het Cenakel (HipSy confirmed); refreshed last_verified on existing series."
 }
